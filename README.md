@@ -9,6 +9,12 @@ This project demonstrates a simple Agent-to-Agent (A2A) workflow using the `a2a-
 - **A2A Client**: A client script that discovers the agent via its Agent Card and sends a message.
 - **Modern Tooling**: Uses `uv` for fast Python package and project management.
 
+## Architecture
+
+![A2A Protocol Implementation architecture](docs/architecture.png)
+
+A minimal Agent-to-Agent workflow: a client discovers a Greeting Agent from its Agent Card and calls it over JSON-RPC.
+
 ## Prerequisites
 
 - Python 3.11 or higher
