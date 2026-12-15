@@ -1,4 +1,4 @@
-﻿# a2a-workflow
+# A2A Protocol Implementation
 
 This project demonstrates a simple Agent-to-Agent (A2A) workflow using the `a2a-sdk`. It implements a basic "Greeting Agent" server and a client to interact with it, showcasing how to build and consume agents using the A2A protocol.
 
@@ -25,8 +25,8 @@ A minimal Agent-to-Agent workflow: a client discovers a Greeting Agent from its 
 1.  **Clone the repository:**
 
     ```bash
-    git clone <repository-url>
-    cd a2a-workflow
+    git clone https://github.com/DevaChaudhari/A2A-Protocol-Implementation.git
+    cd A2A-Protocol-Implementation
     ```
 
 2.  **Install dependencies using `uv`:**
